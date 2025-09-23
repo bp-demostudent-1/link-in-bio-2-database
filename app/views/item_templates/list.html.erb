@@ -1,9 +1,7 @@
-<h1>Howdy!</h1>
+<h1>Link in Bio</h1>
 
-<% @list_of_items.each do |the_item| %>
+<% @items.each do |item| %>
   <div>
-    <a href="<%= the_item.link_url %>">
-      <%= the_item.link_description %>
-    </a>
+    <a href="<%= item.link_url %>"><%= item.link_description %></a>
   </div>
 <% end %>

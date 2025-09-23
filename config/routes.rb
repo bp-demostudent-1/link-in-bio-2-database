@@ -1,3 +1,3 @@
 Rails.application.routes.draw do
-  root "items#index"
+  get("/", { :controller => "item_controller", :action => "list" })
 end
